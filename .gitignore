@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+.ipynb_checkpoints/
+
+# Machine-specific configuration
+config/paths.local.json
+
+# Generated intermediate files and outputs
+data/
+results/
+
+# Local manuscript assets not intended for the public repo
+results_reference/
+writing/
+docs/

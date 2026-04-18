@@ -1,0 +1,17 @@
+name: sequential-typhoon-o3
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - xarray
+  - netcdf4
+  - matplotlib
+  - cartopy
+  - shapely
+  - pyshp
+  - openpyxl
+  - wrf-python
+  - xesmf

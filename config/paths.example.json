@@ -1,0 +1,18 @@
+{
+  "wrf_d01_file": "/absolute/path/to/wrfout_d01_2025-09-17_18:00:00",
+  "wrf_d02_file": "/absolute/path/to/wrfout_d02_2025-09-17_18:00:00",
+  "wrf_d02_diag_file": "/absolute/path/to/wrfout_d02_2025-09-17_18:00:00",
+  "wrf_raw_input_dir": "/absolute/path/to/wrf_output_directory",
+  "era5_raw_instant": "/absolute/path/to/data_stream-oper_stepType-instant.nc",
+  "era5_raw_accum": "/absolute/path/to/data_stream-oper_stepType-accum.nc",
+  "obs_prd_utc_dir": "/absolute/path/to/PRD_per_station_20250101-20251206_UTC",
+  "obs_prd_local_dir": "/absolute/path/to/PRD_per_station_20250101-20251206",
+  "obs_china_input_dir": "/absolute/path/to/china_sites_20250101-20251206",
+  "wrf_station_prd_dir": "/absolute/path/to/stations_wrf_PRD",
+  "city_shp": "/absolute/path/to/city.shp",
+  "station_list_xlsx": "/absolute/path/to/station_list.xlsx",
+  "ibtracs_shp": "/absolute/path/to/IBTrACS.WP.list.v04r01.points.shp",
+  "hysplit_exec_root": "/absolute/path/to/hysplit/exec",
+  "hysplit_working_root": "/absolute/path/to/hysplit/working",
+  "hysplit_arlmap": "/absolute/path/to/hysplit/graphics/arlmap"
+}
