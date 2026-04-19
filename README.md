@@ -91,15 +91,6 @@ Some project-specific materials are not distributed through this repository:
 
 Because these materials are large and workstation-specific, they are not attached to the public code repository. Researchers who need them for verification or reuse should contact the corresponding author listed in the manuscript and request access.
 
-## Validation note
-
-The original validation workflow has been updated so that only the hourly station O3 summary method changes:
-
-- Hourly O3 `NMB` and `NME` use an `80 ug m-3` observation cutoff, following the intended Emery-style benchmark treatment
-- Hourly O3 `R` still uses all valid hourly observation-model pairs
-- Rolling 8 h, MDA8, and meteorological/grid validation logic remain unchanged
-
-This lets the public code reflect the revised validation treatment without rewriting the rest of the legacy evaluation workflow.
 
 ## Repository layout
 
